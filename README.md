@@ -1,9 +1,5 @@
 # Hey, I'm Artyom 👋
 
-<div align="left">
-  <img src="koi/koi.gif" alt="Git Koi" style="max-width: 320px; height: auto;" />
-</div>
-
 BSc Computer Science student at **University College London (UCL)**.  
 
 [![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/artyom-karapetyan-dev)
@@ -26,7 +22,6 @@ BSc Computer Science student at **University College London (UCL)**.
 
 ---
 
-<sub>🐟 <i>The koi fish above dynamically grows, unlocks scales/patterns, and evolves based on my public GitHub activity.</i></sub>
 <!--
 **artyom-karapetyan/artyom-karapetyan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
